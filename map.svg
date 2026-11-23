@@ -2257,6 +2257,7 @@
     <line class="cls-255" x1="2118.4" y1="2067.1" x2="2028.6" y2="2156.9"/>
     <line class="cls-255" x1="2123.4" y1="2065.9" x2="2033.6" y2="1976.1"/>
     <line class="cls-255" x1="1283" y1="2476" x2="1410" y2="2476"/>
+    <line class="cls-255" x1="1415" y1="2476" x2="1542" y2="2476"/>
     <line class="cls-255" x1="1321.6" y1="2387.1" x2="1411.4" y2="2476.9"/>
     <line class="cls-255" x1="1418.6" y1="2475.1" x2="1508.4" y2="2564.9"/>
     <line class="cls-255" x1="1676.6" y1="2279.9" x2="1766.4" y2="2190.1"/>
@@ -7583,6 +7584,22 @@
         </g>
       </g>
     </a>
+    <a xlink:href="https://orebrokommun-my.sharepoint.com/:f:/g/personal/jim_bernstrom_orebro_se/IgBAaxIDdT4XR5gG8yT6PtXCAdazvsxvgMYJzNi5Q4rE4_M?e=Tg9b0Y">
+      <g id="project-film-vet-ni">
+        <g>
+          <rect class="cls-256" x="1506.65" y="2454.84" width="65.73" height="42.14" rx="6.68" ry="6.68"/>
+          <rect class="cls-12" x="1506.64" y="2467.55" width="65.74" height="16.73"/>
+          <g>
+            <path class="cls-276" d="M1521.11,2471.54h1.52l1.96,5.52,1.99-5.52h1.52l-2.81,7.77h-1.43l-2.76-7.77Z"/>
+            <path class="cls-276" d="M1529.3,2471.54h4.25v1.45h-2.78v1.41h2.78v1.42h-2.78v2.04h2.78v1.45h-4.25v-7.77Z"/>
+            <path class="cls-276" d="M1534.17,2471.54h4.31v1.46h-1.42v6.31h-1.5v-6.31h-1.38v-1.46Z"/>
+            <path class="cls-276" d="M1542.53,2471.54h1.42l3.33,5.11v-5.11h1.48v7.77h-1.43l-3.33-5.1v5.1h-1.48v-7.77Z"/>
+            <path class="cls-276" d="M1550.45,2471.54h1.47v7.77h-1.47v-7.77Z"/>
+            <path class="cls-276" d="M1554.61,2473.54h-1.39c0-.68.23-1.24.7-1.68s1.1-.66,1.87-.66c.5,0,.92.09,1.27.28.35.18.63.45.84.79.21.34.32.71.32,1.09,0,.21-.03.41-.1.61-.07.2-.17.41-.32.62-.08.12-.29.33-.61.62-.31.28-.5.47-.58.59-.08.12-.14.27-.2.46s-.09.45-.1.79h-1.44v-.24c0-.47.08-.9.25-1.29.17-.38.45-.75.84-1.08.37-.33.6-.55.68-.68s.12-.27.12-.43c0-.22-.09-.42-.28-.57-.19-.16-.44-.24-.76-.24s-.59.1-.8.29c-.21.19-.31.44-.32.74ZM1555.62,2477.64c.26,0,.48.09.66.26.18.18.27.39.27.64s-.09.46-.27.64-.4.27-.65.27-.47-.09-.65-.27-.27-.39-.27-.64.09-.46.27-.64c.18-.18.39-.26.64-.26Z"/>
+          </g>
+        </g>
+      </g>
+    </a>
     <a xlink:href="https://orebrokommun-my.sharepoint.com/:f:/g/personal/jim_bernstrom_orebro_se/EhtMZR8kcz9EpaK8kdxr-eoBPnnBaW97spALJ_QRDp2DiQ?e=0zBSnf">
       <g id="project-film-videodagbok">
         <rect class="cls-256" x="1379.66" y="2583.84" width="65.73" height="42.14" rx="6.68" ry="6.68"/>
@@ -10793,7 +10810,7 @@
       </g>
     </a>
     <a xlink:href="https://orebrokommun-my.sharepoint.com/:p:/g/personal/jim_bernstrom_orebro_se/EbsjWG-AET9IuWHuEG4WcegB75rzBduMVB33BCudYpN-nA?e=1vfkhE">
-      <g id="uuid-f031da71-0351-4693-8b57-48baa98eb894" data-name="role-fotograf-1-2">
+      <g id="uuid-70631a0a-43ef-4ed1-abea-afec4d6df031" data-name="role-fotograf-1-2">
         <circle class="cls-32" cx="1091.86" cy="2060.01" r="27.5"/>
         <g>
           <g>
